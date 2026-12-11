@@ -6,6 +6,7 @@
 <title>Dra. Dienyfer Farias | Advocacia em Maringá</title>
 <meta name="description" content="Dra. Dienyfer Farias, advogada em Maringá/PR, presencial e online para todo o Brasil. Especialista em Direito Criminal, de Família e Imobiliário e referência em regularização de obras, com redução de até 70% do INSS de obras e emissão de CND.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -26,6 +27,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(250,244,236,.94);backdro
 .brand{display:flex;align-items:center;gap:12px;min-width:0}
 .mono{flex:0 0 auto;width:46px;height:46px;border-radius:12px;background:var(--vinho);color:var(--dourado-claro);display:flex;align-items:center;justify-content:center;font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:19px}
 .brand b{display:block;font-family:'Fraunces',Georgia,serif;font-size:18px;color:var(--vinho);white-space:normal;line-height:1.2}
+.brand .mono{display:flex}
 .brand span{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--suave);font-weight:700}
 nav{display:flex;align-items:center;gap:26px;font-weight:600;font-size:15px}
 nav a:hover{color:var(--vinho2)}
@@ -102,6 +104,21 @@ footer a{font-weight:700;color:#fff}
   section{padding:52px 0}
   .brand b{font-size:15.5px}
 }
+.hero-visual{display:flex;flex-direction:column;gap:26px}
+.hero-foto{position:relative;max-width:400px;margin:0 auto;width:100%}
+.hero-foto .arco{position:absolute;inset:6% 4% 0 4%;border-radius:999px 999px 28px 28px;background:linear-gradient(180deg,var(--vinho2),var(--vinho))}
+.hero-foto .anel{position:absolute;inset:2.5% 0 0 0;border-radius:999px 999px 32px 32px;border:2px solid var(--dourado);opacity:.55;pointer-events:none}
+.hero-foto img{position:relative;display:block;width:100%;height:auto;filter:drop-shadow(0 24px 34px rgba(43,33,24,.28))}
+.js .reveal,.js .reveal-grupo>*{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,.61,.36,1)}
+.js .reveal.visivel,.js .reveal-grupo.visivel>*{opacity:1;transform:none}
+.js .reveal-grupo.visivel>*:nth-child(2){transition-delay:.09s}
+.js .reveal-grupo.visivel>*:nth-child(3){transition-delay:.18s}
+.js .reveal-grupo.visivel>*:nth-child(4){transition-delay:.27s}
+.js .reveal-grupo.visivel>*:nth-child(5){transition-delay:.36s}
+@media (prefers-reduced-motion:reduce){
+  .js .reveal,.js .reveal-grupo>*{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
 </style>
 </head>
 <body>
@@ -125,7 +142,7 @@ footer a{font-weight:700;color:#fff}
 <main id="inicio">
   <div class="hero">
     <div class="wrap hero-grid">
-      <div>
+      <div class="reveal">
         <p class="eyebrow">Criminal · Família · Imobiliário · INSS de obras</p>
         <h1>Seus direitos, nossa prioridade. Informação jurídica faz a diferença.</h1>
         <p class="lead">Sou Dienyfer Farias dos Santos, advogada em Maringá/PR, com atendimento presencial e online para todo o Brasil. Minhas especialidades são o Direito Criminal, de Família e Imobiliário, e sou referência em regularização de obras, sempre com orientação clara para você decidir com segurança.</p>
@@ -140,22 +157,29 @@ footer a{font-weight:700;color:#fff}
           <span>Até 70% de redução no INSS de obras</span>
         </div>
       </div>
-      <div class="hero-card">
+      <div class="hero-visual">
+      <div class="hero-foto reveal">
+        <div class="arco" aria-hidden="true"></div>
+        <div class="anel" aria-hidden="true"></div>
+        <img src="foto-recortada.svg" alt="Dra. Dienyfer Farias, advogada em Maringá/PR" width="598" height="789">
+      </div>
+      <div class="hero-card reveal">
         <p class="q">"Muitos proprietários acabam pagando mais do que o necessário por cometer erros que poderiam ser evitados com orientação adequada."</p>
         <p>Na regularização da sua obra, cada documento e cada dado contam: com a análise certa, é possível reduzir em até 70% o INSS de obras e emitir a CND. Antes de finalizar qualquer procedimento, vale conferir com quem entende do assunto.</p>
         <a class="btn" href="https://wa.me/5544998683036?text=Ol%C3%A1%2C%20Dra.%20Dienyfer%2C%20tudo%20bem%3F%20Quero%20regularizar%20minha%20obra%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" rel="noopener">Pedir orientação</a>
+      </div>
       </div>
     </div>
   </div>
 
   <section>
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-head reveal">
         <p class="eyebrow">Quando procurar ajuda</p>
         <h2>Situações que pedem orientação antes de virar prejuízo</h2>
         <p>Se você se reconhece em alguma destas situações, uma conversa pode evitar custo, demora e dor de cabeça.</p>
       </div>
-      <div class="cards3">
+      <div class="cards3 reveal-grupo">
         <div class="card">
           <h3>Obra para regularizar</h3>
           <p>Você construiu ou reformou e precisa regularizar a obra junto ao INSS, sem pagar mais do que o devido: com orientação adequada, a redução pode chegar a até 70% do INSS de obras, com a emissão da CND ao final.</p>
@@ -174,54 +198,54 @@ footer a{font-weight:700;color:#fff}
 
   <section class="areas" id="areas">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-head reveal">
         <p class="eyebrow">Áreas de atuação</p>
         <h2>Em que posso ajudar você</h2>
         <p>Especialidades em Direito Criminal, de Família e Imobiliário, com referência em regularização de obras. Atendimento presencial em Maringá/PR e online para todo o Brasil, com comunicação direta pelo WhatsApp.</p>
       </div>
-      <div class="area">
+      <div class="area reveal">
         <div class="num">01</div>
         <div>
           <h3>Regularização de obras e INSS da construção civil</h3>
           <p>Referência em regularização de obras: análise da documentação, conferência dos dados usados na apuração e condução do procedimento para você regularizar pagando o valor correto, com redução de até 70% do INSS de obras e emissão de CND, sem surpresas no caminho.</p>
         </div>
       </div>
-      <div class="area">
+      <div class="area reveal">
         <div class="num">02</div>
         <div>
           <h3>Direito Imobiliário</h3>
           <p>Orientação em compra e venda de imóveis, contratos e pendências documentais, para você fechar negócio com segurança jurídica.</p>
         </div>
       </div>
-      <div class="area">
+      <div class="area reveal">
         <div class="num">03</div>
         <div>
           <h3>Direito de Família</h3>
           <p>Divórcio e questões familiares conduzidos com escuta, clareza e cuidado com o que realmente importa para você e para a sua família.</p>
         </div>
       </div>
-      <div class="area">
+      <div class="area reveal">
         <div class="num">04</div>
         <div>
           <h3>Direito Criminal</h3>
           <p>Defesa e acompanhamento em processos criminais, com pós-graduação em júri e execução penal e atuação técnica em cada etapa do caso.</p>
         </div>
       </div>
-      <div class="area">
+      <div class="area reveal">
         <div class="num">05</div>
         <div>
           <h3>Direito Civil</h3>
           <p>Contratos, cobranças, responsabilidade civil e demais questões do dia a dia que pedem uma solução jurídica bem fundamentada.</p>
         </div>
       </div>
-      <div class="area">
+      <div class="area reveal">
         <div class="num">06</div>
         <div>
           <h3>Direito Trabalhista e Previdenciário</h3>
           <p>Questões de trabalho e de benefícios previdenciários analisadas com critério, para você saber exatamente quais são os seus direitos e o melhor caminho para defendê-los.</p>
         </div>
       </div>
-      <div class="area">
+      <div class="area reveal">
         <div class="num">07</div>
         <div>
           <h3>Direito Empresarial</h3>
@@ -234,8 +258,8 @@ footer a{font-weight:700;color:#fff}
 
   <section id="sobre">
     <div class="wrap sobre-grid">
-      <div class="arch"><img src="foto-dienyfer.svg" alt="Dra. Dienyfer Farias, advogada em Maringá/PR" width="720" height="960"></div>
-      <div class="sobre-txt">
+      <div class="arch reveal"><img src="foto-dienyfer.svg" alt="Dra. Dienyfer Farias, advogada em Maringá/PR" width="720" height="960"></div>
+      <div class="sobre-txt reveal">
         <p class="eyebrow">Sobre a advogada</p>
         <h2>Olá, sou a Dra. Dienyfer Farias</h2>
         <p>Advogada com mais de 6 anos de atuação, atendo presencialmente em Maringá/PR e online para todo o Brasil. Minhas especialidades são o Direito Criminal, de Família e Imobiliário, e sou referência em regularização de obras, com redução de até 70% do INSS de obras e emissão de CND. Também atuo nas áreas Cível, Trabalhista, Previdenciária e Empresarial.</p>
@@ -255,12 +279,12 @@ footer a{font-weight:700;color:#fff}
 
   <section class="faixa">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-head reveal">
         <p class="eyebrow" style="color:var(--dourado-claro)">Diferenciais</p>
         <h2>Por que falar comigo</h2>
         <p>Orientação direta, sem intermediários, do primeiro contato ao acompanhamento do seu caso.</p>
       </div>
-      <div class="dif">
+      <div class="dif reveal-grupo">
         <div class="card">
           <h3>Referência em regularização de obras</h3>
           <p>Um nicho específico e técnico, em que um erro de cálculo pode custar caro. Com a análise certa, a redução chega a até 70% do INSS de obras, com a emissão da CND.</p>
@@ -278,7 +302,7 @@ footer a{font-weight:700;color:#fff}
   </section>
 
   <section class="cta-final">
-    <div class="wrap">
+    <div class="wrap reveal">
       <h2>Vai regularizar sua obra ou resolver uma pendência?</h2>
       <p>Conte o seu caso pelo WhatsApp e receba uma primeira orientação sobre o melhor caminho. Sem compromisso.</p>
       <a class="btn" href="https://wa.me/5544998683036?text=Ol%C3%A1%2C%20Dra.%20Dienyfer%2C%20tudo%20bem%3F%20Vim%20pelo%20seu%20site%20e%20quero%20uma%20primeira%20orienta%C3%A7%C3%A3o." target="_blank" rel="noopener">Começar a conversa</a>
@@ -287,7 +311,7 @@ footer a{font-weight:700;color:#fff}
 
   <section id="contato" style="padding-top:0">
     <div class="wrap contato-grid">
-      <div class="info">
+      <div class="info reveal">
         <p class="eyebrow">Contato</p>
         <h2 style="font-size:clamp(28px,4vw,38px);margin:12px 0 18px">Fale com a Dra. Dienyfer</h2>
         <p><b>WhatsApp:</b> <a href="https://wa.me/5544998683036" target="_blank" rel="noopener">(44) 99868-3036</a></p>
@@ -296,7 +320,7 @@ footer a{font-weight:700;color:#fff}
         <p><b>OAB/PR:</b> 106.283</p>
         <p>Prefere deixar as informações organizadas? Preencha o formulário ao lado e a mensagem chega pronta no meu WhatsApp.</p>
       </div>
-      <form id="formContato">
+      <form id="formContato" class="reveal">
         <label for="nome">Seu nome</label>
         <input id="nome" name="nome" type="text" placeholder="Como posso chamar você?" required>
         <label for="assunto">Assunto</label>
@@ -348,6 +372,20 @@ document.getElementById('formContato').addEventListener('submit',function(e){
   if(mensagem){texto+=' Mensagem: '+mensagem;}
   window.open('https://wa.me/5544998683036?text='+encodeURIComponent(texto),'_blank');
 });
+(function(){
+  var alvos=document.querySelectorAll('.reveal,.reveal-grupo');
+  if(!('IntersectionObserver' in window)||
+     window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    alvos.forEach(function(el){el.classList.add('visivel')});
+    return;
+  }
+  var io=new IntersectionObserver(function(entradas){
+    entradas.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('visivel');io.unobserve(e.target)}
+    });
+  },{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+  alvos.forEach(function(el){io.observe(el)});
+})();
 </script>
 </body>
 </html>
