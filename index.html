@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Dienyfer Farias | Advocacia em Maringá</title>
+<meta name="description" content="Dra. Dienyfer Farias, advogada em Maringá/PR. Direito Imobiliário, regularização de obras e INSS da construção civil, Família, Criminal e Civil. Atendimento online.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --creme:#FAF4EC; --creme2:#F3E8D8; --vinho:#5E1F24; --vinho2:#7A2B31;
+  --dourado:#C9A227; --dourado-claro:#E9C98A; --tinta:#2B2118; --suave:#6B5B4C;
+  --branco:#FFFDF9; --linha:#E4D5BE; --verde:#1FA855;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--creme);color:var(--tinta);line-height:1.6}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15;color:var(--vinho)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px}
+header{position:sticky;top:0;z-index:50;background:rgba(250,244,236,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+.hd{padding-top:14px;padding-bottom:14px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.mono{flex:0 0 auto;width:46px;height:46px;border-radius:12px;background:var(--vinho);color:var(--dourado-claro);display:flex;align-items:center;justify-content:center;font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:19px}
+.brand b{display:block;font-family:'Fraunces',Georgia,serif;font-size:18px;color:var(--vinho);white-space:normal;line-height:1.2}
+.brand span{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--suave);font-weight:700}
+nav{display:flex;align-items:center;gap:26px;font-weight:600;font-size:15px}
+nav a:hover{color:var(--vinho2)}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--verde);color:#fff;font-weight:800;padding:13px 24px;border-radius:999px;font-size:15px;box-shadow:0 8px 20px rgba(31,168,85,.28);transition:transform .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--vinho);border:2px solid var(--vinho);box-shadow:none}
+.btn.small{padding:10px 18px;font-size:14px}
+.menu-btn{display:none;background:var(--vinho);color:#fff;border:0;border-radius:10px;padding:10px 16px;font-weight:800;font-family:inherit;cursor:pointer}
+.hero{padding:72px 0 64px;background:linear-gradient(160deg,var(--creme) 55%,var(--creme2))}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:var(--dourado)}
+.hero h1{font-size:clamp(34px,5vw,54px);margin:14px 0 18px}
+.hero p.lead{font-size:18px;color:var(--suave);max-width:560px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin:28px 0 26px}
+.provas{display:flex;flex-wrap:wrap;gap:10px}
+.provas span{background:var(--branco);border:1px solid var(--linha);border-radius:999px;padding:8px 16px;font-size:13.5px;font-weight:700;color:var(--vinho)}
+.hero-card{background:var(--vinho);color:#F7EBD9;border-radius:26px;padding:36px 32px;box-shadow:0 24px 48px rgba(94,31,36,.25)}
+.hero-card .q{font-family:'Fraunces',Georgia,serif;font-size:25px;line-height:1.35;color:#fff}
+.hero-card p{margin-top:16px;font-size:15px;color:#EAD9C2}
+.hero-card .btn{margin-top:24px}
+section{padding:72px 0}
+.sec-head{max-width:680px;margin-bottom:40px}
+.sec-head h2{font-size:clamp(28px,4vw,40px);margin:12px 0 12px}
+.sec-head p{color:var(--suave);font-size:17px}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--branco);border:1px solid var(--linha);border-radius:20px;padding:28px}
+.card h3{font-size:20px;margin-bottom:10px}
+.card p{color:var(--suave);font-size:15.5px}
+.areas{background:var(--branco);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.area{display:grid;grid-template-columns:64px 1fr;gap:20px;padding:26px 0;border-bottom:1px solid var(--linha)}
+.area:last-of-type{border-bottom:0}
+.area .num{font-family:'Fraunces',Georgia,serif;font-size:26px;color:var(--dourado);font-weight:700}
+.area h3{font-size:22px;margin-bottom:6px}
+.area p{color:var(--suave);max-width:760px}
+.sobre-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:52px;align-items:center}
+.arch{border-radius:999px 999px 24px 24px;overflow:hidden;border:6px solid var(--branco);box-shadow:0 24px 48px rgba(43,33,24,.18);max-width:400px;margin:0 auto;width:100%}
+.arch img{display:block;width:100%;height:auto}
+.sobre-txt h2{font-size:clamp(28px,4vw,40px);margin:12px 0 16px}
+.sobre-txt p{color:var(--suave);font-size:17px;margin-bottom:14px}
+.check{list-style:none;margin:22px 0 28px}
+.check li{padding:9px 0 9px 34px;position:relative;font-weight:600;border-bottom:1px dashed var(--linha)}
+.check li:before{content:"✓";position:absolute;left:0;top:8px;width:23px;height:23px;border-radius:50%;background:var(--vinho);color:var(--dourado-claro);font-size:13px;display:flex;align-items:center;justify-content:center}
+.faixa{background:var(--vinho);color:#F7EBD9}
+.faixa h2{color:#fff}
+.faixa .sec-head p{color:#EAD9C2}
+.dif{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dif .card{background:rgba(255,255,255,.06);border-color:rgba(233,201,138,.35)}
+.dif .card h3{color:var(--dourado-claro)}
+.dif .card p{color:#EAD9C2}
+.cta-final{text-align:center}
+.cta-final h2{font-size:clamp(30px,4.5vw,44px);max-width:720px;margin:0 auto 16px}
+.cta-final p{color:var(--suave);font-size:17px;max-width:620px;margin:0 auto 30px}
+.contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.info p{margin-bottom:16px;color:var(--suave);font-size:16.5px}
+.info b{color:var(--vinho)}
+form{background:var(--branco);border:1px solid var(--linha);border-radius:22px;padding:30px}
+form label{display:block;font-weight:700;font-size:14px;margin:16px 0 6px;color:var(--vinho)}
+form label:first-child{margin-top:0}
+form input,form select,form textarea{width:100%;padding:13px 15px;border:1.5px solid var(--linha);border-radius:12px;font-family:inherit;font-size:15.5px;background:var(--creme);color:var(--tinta)}
+form textarea{min-height:96px;resize:vertical}
+form button{margin-top:22px;width:100%;justify-content:center;border:0;cursor:pointer;font-family:inherit}
+footer{background:var(--vinho);color:#EAD9C2;padding:38px 0;font-size:14.5px}
+.foot{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+footer a{font-weight:700;color:#fff}
+.float-wa{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--verde);display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px rgba(31,168,85,.4)}
+.float-wa svg{width:30px;height:30px;fill:#fff}
+@media(max-width:860px){
+  nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--creme);flex-direction:column;align-items:flex-start;padding:18px 24px;gap:16px;border-bottom:1px solid var(--linha)}
+  nav.open{display:flex}
+  .menu-btn{display:block}
+  .hero{padding:48px 0}
+  .hero-grid,.sobre-grid,.contato-grid{grid-template-columns:1fr}
+  .cards3,.dif{grid-template-columns:1fr}
+  section{padding:52px 0}
+  .brand b{font-size:15.5px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#inicio">
+      <span class="mono">DF</span>
+      <span><b>Dra. Dienyfer Farias</b><span>Advocacia · Maringá/PR</span></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰ Menu</button>
+    <nav id="nav">
+      <a href="#areas">Áreas de atuação</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+      <a class="btn small" href="https://wa.me/5544998683036?text=Ol%C3%A1%2C%20Dra.%20Dienyfer%2C%20tudo%20bem%3F%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Imobiliário · INSS de obras · Família · Criminal · Civil</p>
+        <h1>Seus direitos, nossa prioridade. Informação jurídica faz a diferença.</h1>
+        <p class="lead">Sou Dienyfer Farias dos Santos, advogada em Maringá/PR, com atendimento online. Atuo na regularização de obras e no INSS da construção civil, no Direito Imobiliário, de Família, Criminal e Civil, sempre com orientação clara para você decidir com segurança.</p>
+        <div class="hero-cta">
+          <a class="btn" href="https://wa.me/5544998683036?text=Ol%C3%A1%2C%20Dra.%20Dienyfer%2C%20tudo%20bem%3F%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" rel="noopener">Conversar no WhatsApp</a>
+          <a class="btn ghost" href="#areas">Ver áreas de atuação</a>
+        </div>
+        <div class="provas">
+          <span>OAB/PR 106.283</span>
+          <span>Mais de 6 anos de advocacia</span>
+          <span>Maringá/PR e online</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <p class="q">"Muitos proprietários acabam pagando mais do que o necessário por cometer erros que poderiam ser evitados com orientação adequada."</p>
+        <p>Na regularização da sua obra, cada documento e cada dado contam. Antes de finalizar qualquer procedimento, vale conferir com quem entende do assunto.</p>
+        <a class="btn" href="https://wa.me/5544998683036?text=Ol%C3%A1%2C%20Dra.%20Dienyfer%2C%20tudo%20bem%3F%20Quero%20regularizar%20minha%20obra%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" rel="noopener">Pedir orientação</a>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Quando procurar ajuda</p>
+        <h2>Situações que pedem orientação antes de virar prejuízo</h2>
+        <p>Se você se reconhece em alguma destas situações, uma conversa pode evitar custo, demora e dor de cabeça.</p>
+      </div>
+      <div class="cards3">
+        <div class="card">
+          <h3>Obra para regularizar</h3>
+          <p>Você construiu ou reformou e precisa regularizar a obra junto ao INSS, sem pagar mais do que o devido por erro de cálculo ou de documento.</p>
+        </div>
+        <div class="card">
+          <h3>Imóvel com pendência</h3>
+          <p>Compra, venda, contrato ou documentação do imóvel travados por alguma irregularidade que você não sabe como resolver.</p>
+        </div>
+        <div class="card">
+          <h3>Família ou processo</h3>
+          <p>Divórcio, questões de família ou um processo criminal ou civil em que você precisa de defesa e acompanhamento de perto.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" id="areas">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Áreas de atuação</p>
+        <h2>Em que posso ajudar você</h2>
+        <p>Atuação em Maringá/PR e atendimento online, com comunicação direta pelo WhatsApp.</p>
+      </div>
+      <div class="area">
+        <div class="num">01</div>
+        <div>
+          <h3>Regularização de obras e INSS da construção civil</h3>
+          <p>Análise da documentação da obra, conferência dos dados usados na apuração e condução do procedimento para você regularizar pagando o valor correto, sem surpresas no caminho.</p>
+        </div>
+      </div>
+      <div class="area">
+        <div class="num">02</div>
+        <div>
+          <h3>Direito Imobiliário</h3>
+          <p>Orientação em compra e venda de imóveis, contratos e pendências documentais, para você fechar negócio com segurança jurídica.</p>
+        </div>
+      </div>
+      <div class="area">
+        <div class="num">03</div>
+        <div>
+          <h3>Direito de Família</h3>
+          <p>Divórcio e questões familiares conduzidos com escuta, clareza e cuidado com o que realmente importa para você e para a sua família.</p>
+        </div>
+      </div>
+      <div class="area">
+        <div class="num">04</div>
+        <div>
+          <h3>Direito Criminal</h3>
+          <p>Defesa e acompanhamento em processos criminais, com pós-graduação em júri e execução penal e atuação técnica em cada etapa do caso.</p>
+        </div>
+      </div>
+      <div class="area">
+        <div class="num">05</div>
+        <div>
+          <h3>Direito Civil</h3>
+          <p>Contratos, cobranças, responsabilidade civil e demais questões do dia a dia que pedem uma solução jurídica bem fundamentada.</p>
+        </div>
+      </div>
+      <p style="margin-top:30px"><a class="btn" href="https://wa.me/5544998683036?text=Ol%C3%A1%2C%20Dra.%20Dienyfer%2C%20tudo%20bem%3F%20Vim%20pelo%20seu%20site%20e%20quero%20saber%20como%20voc%C3%AA%20pode%20me%20ajudar." target="_blank" rel="noopener">Perguntar no WhatsApp</a></p>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="wrap sobre-grid">
+      <div class="arch"><img src="foto-dienyfer.svg" alt="Dra. Dienyfer Farias, advogada em Maringá/PR" width="720" height="960"></div>
+      <div class="sobre-txt">
+        <p class="eyebrow">Sobre a advogada</p>
+        <h2>Olá, sou a Dra. Dienyfer Farias</h2>
+        <p>Advogada com mais de 6 anos de atuação em Maringá/PR e atendimento online, trabalho com Direito Imobiliário, regularização de obras e INSS da construção civil, Família, Criminal e Civil.</p>
+        <p>Minha forma de trabalhar é simples: informação jurídica clara, sem juridiquês desnecessário, para você entender o seu caso e decidir com tranquilidade. Também atuo como conselheira municipal da mulher, compromisso que levo para cada atendimento.</p>
+        <ul class="check">
+          <li>OAB/PR 106.283</li>
+          <li>Mais de 6 anos de advocacia</li>
+          <li>Pós-graduação em júri e execução penal</li>
+          <li>Conselheira municipal da mulher</li>
+          <li>Atendimento em Maringá/PR e online</li>
+        </ul>
+        <a class="btn" href="https://wa.me/5544998683036?text=Ol%C3%A1%2C%20Dra.%20Dienyfer%2C%20tudo%20bem%3F%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Falar com a Dra. Dienyfer</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="faixa">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow" style="color:var(--dourado-claro)">Diferenciais</p>
+        <h2>Por que falar comigo</h2>
+        <p>Orientação direta, sem intermediários, do primeiro contato ao acompanhamento do seu caso.</p>
+      </div>
+      <div class="dif">
+        <div class="card">
+          <h3>Especialidade em INSS de obras</h3>
+          <p>Um nicho específico e técnico, em que um erro de cálculo pode custar caro. Aqui, a conferência é feita com critério.</p>
+        </div>
+        <div class="card">
+          <h3>Informação que faz a diferença</h3>
+          <p>Você recebe a explicação do seu caso em linguagem clara, com os caminhos possíveis e os riscos de cada um.</p>
+        </div>
+        <div class="card">
+          <h3>Perto de você</h3>
+          <p>Atendimento em Maringá/PR e online, com resposta pelo WhatsApp e acompanhamento próximo durante todo o processo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-final">
+    <div class="wrap">
+      <h2>Vai regularizar sua obra ou resolver uma pendência?</h2>
+      <p>Conte o seu caso pelo WhatsApp e receba uma primeira orientação sobre o melhor caminho. Sem compromisso.</p>
+      <a class="btn" href="https://wa.me/5544998683036?text=Ol%C3%A1%2C%20Dra.%20Dienyfer%2C%20tudo%20bem%3F%20Vim%20pelo%20seu%20site%20e%20quero%20uma%20primeira%20orienta%C3%A7%C3%A3o." target="_blank" rel="noopener">Começar a conversa</a>
+    </div>
+  </section>
+
+  <section id="contato" style="padding-top:0">
+    <div class="wrap contato-grid">
+      <div class="info">
+        <p class="eyebrow">Contato</p>
+        <h2 style="font-size:clamp(28px,4vw,38px);margin:12px 0 18px">Fale com a Dra. Dienyfer</h2>
+        <p><b>WhatsApp:</b> <a href="https://wa.me/5544998683036" target="_blank" rel="noopener">(44) 99868-3036</a></p>
+        <p><b>Instagram:</b> <a href="https://www.instagram.com/direitoemsalto" target="_blank" rel="noopener">@direitoemsalto</a></p>
+        <p><b>Atendimento:</b> Maringá/PR e online</p>
+        <p><b>OAB/PR:</b> 106.283</p>
+        <p>Prefere deixar as informações organizadas? Preencha o formulário ao lado e a mensagem chega pronta no meu WhatsApp.</p>
+      </div>
+      <form id="formContato">
+        <label for="nome">Seu nome</label>
+        <input id="nome" name="nome" type="text" placeholder="Como posso chamar você?" required>
+        <label for="assunto">Assunto</label>
+        <select id="assunto" name="assunto">
+          <option>Regularização de obra e INSS</option>
+          <option>Direito Imobiliário</option>
+          <option>Direito de Família</option>
+          <option>Direito Criminal</option>
+          <option>Direito Civil</option>
+          <option>Outro assunto</option>
+        </select>
+        <label for="formato">Formato preferido</label>
+        <select id="formato" name="formato">
+          <option>Online</option>
+          <option>Presencial em Maringá</option>
+        </select>
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" placeholder="Conte um pouco do seu caso"></textarea>
+        <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>Dra. Dienyfer Farias dos Santos · OAB/PR 106.283 · Maringá/PR</span>
+    <span><a href="https://wa.me/5544998683036" target="_blank" rel="noopener">WhatsApp (44) 99868-3036</a> · <a href="https://www.instagram.com/direitoemsalto" target="_blank" rel="noopener">@direitoemsalto</a></span>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/5544998683036?text=Ol%C3%A1%2C%20Dra.%20Dienyfer%2C%20tudo%20bem%3F%20Vim%20pelo%20seu%20site." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4.6 29l7.3-1.9c1.3.7 2.7 1 4.1 1 6.6 0 12-5.3 12-11.9C28 8.3 22.6 3 16 3zm0 21.8c-1.3 0-2.6-.3-3.7-1l-.3-.2-2.8.7.8-2.7-.2-.3c-.8-1.2-1.2-2.6-1.2-4 0-4.2 3.4-7.6 7.6-7.6s7.6 3.4 7.6 7.6-3.4 7.5-7.8 7.5zm4.2-5.7c-.2-.1-1.4-.7-1.6-.7-.2-.1-.4-.1-.5.1-.2.2-.6.7-.7.9-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.4c.1-.1.2-.3.2-.4.1-.2 0-.3 0-.4l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.7.3-.2.2-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.4-.6 1.6-1.2.2-.6.2-1 .1-1.1 0-.1-.2-.2-.4-.3z"/></svg>
+</a>
+
+<script>
+document.getElementById('menuBtn').addEventListener('click',function(){
+  document.getElementById('nav').classList.toggle('open');
+});
+document.getElementById('formContato').addEventListener('submit',function(e){
+  e.preventDefault();
+  var nome=document.getElementById('nome').value.trim();
+  var assunto=document.getElementById('assunto').value;
+  var formato=document.getElementById('formato').value;
+  var mensagem=document.getElementById('mensagem').value.trim();
+  var texto='Olá, Dra. Dienyfer, tudo bem? Meu nome é '+nome+'. Assunto: '+assunto+'. Formato preferido: '+formato+'.';
+  if(mensagem){texto+=' Mensagem: '+mensagem;}
+  window.open('https://wa.me/5544998683036?text='+encodeURIComponent(texto),'_blank');
+});
+</script>
+</body>
+</html>
